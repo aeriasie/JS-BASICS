@@ -1,0 +1,16 @@
+body {
+    font-family: Arial;
+}
+
+table td {
+    padding: 5px 10px;
+}
+
+input {
+    width: 180px;
+}
+
+#fullname {
+    font-weight: bold;
+    margin-top: 5px;
+}

@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    font-weight: bold;
+}
+
+input {
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 5px 10px;
+    margin-right: 5px;
+}
+
+#numbersList {
+    margin-top: 10px;
+}
+
+.sum {
+    color: blue;
+    font-weight: bold;
+}
+
+.highest {
+    color: green;
+    font-weight: bold;
+}
+
+.lowest {
+    color: red;
+    font-weight: bold;
+}
